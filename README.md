@@ -1,0 +1,1 @@
+This repository contains a balanced sample of the dataset used for classifying Arabic triliteral basic verbs into ten morphological bāb classes. The shared sample includes ten verb records from each class, together with their past and present forms. The complete dataset used in the experiments contains 1,200 verb records and 2,400 verb forms.
